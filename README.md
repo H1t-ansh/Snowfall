@@ -86,13 +86,6 @@ Settings are not saved between runs.
 - **Can't find the app:** it has a taskbar button; the overlay itself has none.
 - **Stuck process:** end `python.exe` in Task Manager.
 
-## Roadmap
-
-- [ ] Multi-monitor support
-- [ ] Save settings to a config file
-- [ ] Start with Windows option
-- [ ] Packaged `.exe` release
-
 ## License
 
 MIT, see [LICENSE](LICENSE).
